@@ -1,18 +1,23 @@
-Hi, I'm Emiliano 👋
+Hi, I’m Emiliano 👋
 
-Linux Infrastructure & Security Engineer | Focused on Server Administration, Networking, and Defensive Cybersecurity (Blue Team / Hardening).
-I bridge software development and systems operations to automate deployments, harden Linux environments, and build resilient, monitored infrastructure.
+Linux Infrastructure and Security Engineer | Specialized in server administration, networking, and defensive cybersecurity (*Blue Team* / *hardening*).
+I act as a bridge between software development and systems operations to automate deployments, strengthen Linux environments, and build resilient, monitored infrastructure.
 
-🛠️ Technical Stack & Tools
+🛠️ Technical Stack and Tools
 
 • Operating Systems: Arch Linux, Debian / Ubuntu Server.
-• Networking & Security: TCP/IP, SSH (ed25519), Firewalls (ufw / nftables), Fail2Ban, Nmap, Linux Hardening, Log Analysis.
-• Programming & Automation: Python, Bash Scripting, Git.
-• Infrastructure & Containers: Docker, Nginx (Reverse Proxy), systemd.
 
-🖥️ Homelab & Infrastructure Projects
+• Networking and Security: TCP/IP, SSH (ed25519), firewalls (ufw / nftables), Fail2Ban, Nmap, Linux *hardening*, and log analysis.
 
-Operating a dedicated bare-metal Linux server environment to architect, secure, and test:
-• Automated Server Hardening: Bash scripts for baseline security, SSH lockdown, and automated firewall rules.
-• Active Defense & Alerting: Python-based log analyzers, network scanners, and automated incident response.
-• Secure Deployments: Isolated container architectures with Docker and hardened Nginx reverse proxies.
+• Programming and Automation: Python, Bash scripting, Git.
+
+• Infrastructure and Containers: Docker, Nginx (reverse proxy), systemd.
+
+🖥️ Homelab and Infrastructure Projects
+
+Managing a Linux server environment on bare-metal hardware to design, secure, and test:
+• Automated server *hardening*: Bash scripts to establish a security baseline, restrict SSH access, and automatically configure firewall rules.
+
+• Active defense and alerting: Python-based tools for log analysis, network scanning, and automated incident response.
+
+• Secure deployments: Architectures using isolated Docker containers and Nginx reverse proxies, configured according to hardened security standards.
