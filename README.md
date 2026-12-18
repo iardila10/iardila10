@@ -14,8 +14,7 @@ I act as a bridge between software development and systems operations to automat
 • Infrastructure and Containers: Docker, Nginx (reverse proxy), systemd.
 
 🖥️ Homelab and Infrastructure Projects
-
-Managing a Linux server environment on bare-metal hardware to design, secure, and test:
+ Managing a Linux server environment on bare-metal hardware to design, secure, and test:
 • Automated server *hardening*: Bash scripts to establish a security baseline, restrict SSH access, and automatically configure firewall rules.
 
 • Active defense and alerting: Python-based tools for log analysis, network scanning, and automated incident response.
